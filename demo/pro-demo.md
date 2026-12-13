@@ -203,6 +203,16 @@ vue2(单页面):[https://github.com/bosscheng/jessibuca-vue-demo/tree/pro-vue2](
 [http://jessibuca.monibuca.com/pro/play-vod-demo-hls-ts.html](http://jessibuca.monibuca.com/pro/play-vod-demo-hls-ts.html)
 
 
+### 显示首帧demo（支持逐帧播放，逐关键帧(I帧)播放，切换通道, 4k25P(硬解码+软解码)，AES-128 加密，支持seek）
+
+------
+#### https
+
+[https://jessibuca.com/pro/play-vod-demo-show-first-frame.html](https://jessibuca.com/pro/play-vod-demo-show-first-frame.html)
+
+#### http
+[http://jessibuca.monibuca.com/pro/play-vod-demo-show-first-frame.html](http://jessibuca.monibuca.com/pro/play-vod-demo-show-first-frame.html)
+
 
 ### flv demo（支持逐帧播放，逐关键帧(I帧)播放，4k25P(硬解码+软解码)，支持本地seek）
 
